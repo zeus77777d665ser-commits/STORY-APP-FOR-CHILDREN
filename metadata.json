@@ -1,0 +1,7 @@
+{
+  "name": "قصه گوی جادویی (Magic Storyteller)",
+  "description": "An interactive AI-powered storyteller where children create characters, illustrate them, and engage in real-time conversations to shape the story's destiny.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
